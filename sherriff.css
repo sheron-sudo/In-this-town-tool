@@ -1,0 +1,25 @@
+
+.sh-dashboard{margin:18px 0 22px;padding:20px;position:relative;overflow:hidden}
+.sh-dashboard:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,#a78bfa,#f472b6,#fbbf24)}
+.sh-dash-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:16px}
+.sh-dash-head h2{margin:4px 0 0;font-size:1.35rem;letter-spacing:-.03em}
+.eyebrow{font-size:.67rem;letter-spacing:.16em;color:#b8a3ff;font-weight:800}
+.status-chip{white-space:nowrap;border:1px solid #55466e;background:#211832;color:#d8c9ff;border-radius:999px;padding:7px 10px;font-size:.72rem}
+.status-chip i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#fbbf24;margin-right:6px}
+.sh-account-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.sh-account{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:5px;min-width:0}
+.sh-platform{display:flex;align-items:center;gap:8px;color:#c9bddb;font-size:.78rem;margin-bottom:4px}
+.yt-mark,.ig-mark{display:grid;place-items:center;width:25px;height:25px;border-radius:8px;font-weight:900}
+.yt-mark{background:#ff0033;color:white}.ig-mark{background:linear-gradient(135deg,#7847d8,#f14c91,#ffb44d);color:white;font-size:1.2rem}
+.sh-account strong{font-size:.96rem;overflow-wrap:anywhere}
+.sh-account small{font-size:.72rem;color:#a99bb9;overflow-wrap:anywhere}
+.sh-account a{font-size:.78rem;color:#c6a8ff;text-decoration:none;margin-top:7px}
+.sh-account a:hover{text-decoration:underline}
+.sh-intel{display:flex;gap:12px;margin-top:14px;padding:14px;border-radius:13px;background:rgba(167,139,250,.09);border:1px solid rgba(167,139,250,.2)}
+.sh-intel-icon{font-size:1.35rem;color:#d2baff}
+.sh-intel b{font-size:.85rem}.sh-intel p{font-size:.76rem;line-height:1.5;color:#b9adca;margin:5px 0 0}
+.sh-target-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:15px}
+.sh-target-row label{font-size:.8rem;font-weight:700}
+.sh-target-row select{background:#211832;color:#fff;border:1px solid #5a4b70;border-radius:9px;padding:8px 10px}
+.sh-target-row span{font-size:.7rem;color:#9e91ae}
+@media(max-width:520px){.sh-dashboard{padding:15px}.sh-dash-head{align-items:flex-start;flex-direction:column}.sh-account-grid{grid-template-columns:1fr}.sh-target-row{align-items:flex-start}.sh-target-row span{width:100%}}
